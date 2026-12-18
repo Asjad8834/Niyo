@@ -4,7 +4,7 @@ import { CheckCircle2, Download, Image as ImageIcon } from "lucide-react";
 
 import "./styles/global.css"
 import "./styles/App.css";
-import "./styles/header.css";
+import "./styles/Header.css";
 import "./styles/ImageUploader.css";
 
 import Header from "./components/Header";
