@@ -10,6 +10,13 @@ import config from "./config/env.js";
 
 const app = express();
 
+app.use((req, res, next) => {
+    console.log(
+        `[${new Date().toISOString()}] ${req.method} ${req.originalUrl}`
+    );
+    next();
+});
+
 app.set("trust proxy", 1);
 
 // Security headers
